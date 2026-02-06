@@ -1038,3 +1038,10 @@ button:active {
   border: 2px solid #00ff00;
   cursor: pointer;
 }
+#gameCanvas {
+  pointer-events: none;
+}
+#terminalBtn {
+  pointer-events: auto;
+  z-index: 999999;
+}
